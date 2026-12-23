@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KEMAL ABIDZAR — Web Developer for Cafe & UMKM</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0a;color:#fff;font-family:'Inter',sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.container{max-width:1100px;margin:0 auto;padding:24px 20px 80px}
+
+/* NAV */
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-0.5px}
+.logo span{color:#c8ff00}
+.nav-btn{background:#fff;color:#000;padding:10px 18px;border-radius:100px;font-weight:600;font-size:14px}
+
+/* HERO */
+.hero{margin-top:30px}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(52px,10vw,110px);line-height:0.9;letter-spacing:-3px;font-weight:700}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:1.5px #fff}
+.hero p{margin-top:20px;color:#a1a1a1;font-size:17px;max-width:520px;line-height:1.6}
+.hero-tags{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.tag{border:1px solid #2a2a2a;padding:8px 14px;border-radius:100px;font-size:13px;color:#ccc}
+.tag b{color:#c8ff00}
+
+/* BENTO */
+.bento{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:40px}
+.card{background:#141414;border:1px solid #222;border-radius:24px;padding:24px;overflow:hidden;position:relative;transition:.3s}
+.card:hover{border-color:#444;transform:translateY(-3px)}
+.card.large{grid-column:span 2}
+.card.tall{grid-row:span 2}
+.card h3{font-family:'Space Grotesk',sans-serif;font-size:22px;margin-bottom:8px}
+.card p{color:#a1a1a1;font-size:14px;line-height:1.6}
+.card .num{font-size:12px;color:#666;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;display:block}
+.card .img{width:100%;height:180px;object-fit:cover;border-radius:16px;margin:14px 0}
+.card .link{display:inline-block;margin-top:14px;background:#c8ff00;color:#000;padding:10px 16px;border-radius:100px;font-weight:600;font-size:13px}
+.card.dark-green{background:#c8ff00;color:#000}
+.card.dark-green p{color:#222}
+.card.dark-green h3{font-size:28px;line-height:1.1}
+
+/* SERVICES */
+.services{margin-top:60px}
+.services h2{font-family:'Space Grotesk',sans-serif;font-size:36px;letter-spacing:-1px;margin-bottom:20px}
+.price-row{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #222;padding:22px 0}
+.price-row:last-child{border-bottom:1px solid #222}
+.price-row h3{font-size:18px}
+.price-row p{color:#888;font-size:14px;margin-top:4px}
+.price{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#c8ff00}
+
+/* FOOTER CTA */
+.cta{margin-top:60px;background:#fff;color:#000;border-radius:28px;padding:36px;text-align:center}
+.cta h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,6vw,48px);line-height:1;letter-spacing:-1px}
+.cta p{color:#555;margin:14px 0 22px}
+.cta a{display:inline-block;background:#000;color:#fff;padding:14px 28px;border-radius:100px;font-weight:600}
+.footer{margin-top:30px;text-align:center;color:#555;font-size:13px}
+
+@media(max-width:700px){
+  .bento{grid-template-columns:1fr}
+  .card.large{grid-column:span 1}
+  .price-row{flex-direction:column;align-items:flex-start;gap:10px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<nav>
+  <div class="logo">MALLS<span>.</span></div>
+  <a class="nav-btn" href="https://wa.me/6288213213358?text=Halo%20Kemal,%20gue%20mau%20bikin%20web">Available for Project ↗</a>
+</nav>
+
+<div class="hero">
+  <h1>KEMAL<br><span class="outline">ABIDZAR</span></h1>
+  <p>Gue bantu Cafe & UMKM punya website yang bikin customer gampang liat menu & order langsung dari HP. Tanpa ribet, tanpa mahal.</p>
+  <div class="hero-tags">
+    <span class="tag"><b>●</b> Depok, Indonesia</span>
+    <span class="tag">Mahasiswa UT</span>
+    <span class="tag">Web Developer</span>
+  </div>
+</div>
+
+<div class="bento">
+  <!-- PROJECT BLANC -->
+  <div class="card large">
+    <span class="num">01 — Project Terbaru</span>
+    <h3>Blanc — Space N Coffee</h3>
+    <p>Concept website untuk coffee shop cozy di Depok. Menu bisa di-filter (Coffee / Non-Coffee / Food), tombol order langsung ke WhatsApp.</p>
+    <img class="img" src="bar.jpg" alt="Blanc Cafe - Bar Area">
+    <a class="link" href="https://malls-file.vercel.app/" target="_blank">Lihat Live Demo ↗</a>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="card">
+    <span class="num">About</span>
+    <h3>Halo, gue Kemal 👋</h3>
+    <p>Gue Developer terjangkau, makanya suka bikinin web buat cafe biar keliatan se-cozy tempatnya. Fokus gue: web yang cepet, rapi di HP, dan bikin orang langsung pengen order.</p>
+  </div>
+
+  <!-- PROJECT LATIN -->
+  <div class="card">
+    <span class="num">02 — Project</span>
+    <h3>Latin Coffee</h3>
+    <p>Website cafe kedua. Vibe lebih bold, menu lengkap, + sistem order via WA.</p>
+    <a class="link" href="https://latin-coffee.vercel.app/" target="_blank">Lihat Demo ↗</a>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="card">
+    <span class="num">What I Do</span>
+    <h3>HTML • CSS • JS</h3>
+    <p>Landing Page<br>Website Cafe & UMKM<br>Menu Digital + Order WA<br>Button Maps, online 24 jam</p>
+  </div>
+
+  <!-- CTA CARD -->
+  <div class="card dark-green">
+    <h3>Punya cafe / usaha?<br>Bikin web-nya sekarang.</h3>
+    <p>Konsultasi gratis, gak harus jadi dulu. Chat aja dulu.</p>
+    <a href="https://wa.me/6281234567890?text=Halo%20Kemal,%20gue%20mau%20tanya%20bikin%20web" target="_blank" style="display:inline-block;margin-top:16px;background:#000;color:#fff;padding:12px 20px;border-radius:100px;font-weight:600;font-size:14px">Chat WhatsApp ↗</a>
+  </div>
+</div>
+ 
+<div class="services">
+  <h2>Services & Pricing</h2>
+  <div class="price-row">
+    <div><h3>Landing Page — 1 Halaman</h3><p>Cocok buat kenalan + tombol WA. Jadi 1 hari.</p></div>
+    <div class="price">Mulai 100k</div>
+  </div>
+  <div class="price-row">
+    <div><h3>Web Cafe / UMKM Lengkap</h3><p>Kayak Blanc: Menu + Filter + Order WA + Maps.</p></div>
+    <div class="price">Mulai 150k</div>
+  </div>
+  <div class="price-row">
+    <div><h3>Maintenance Bulanan</h3><p>Ganti menu, ganti harga, ganti foto. Lo tinggal chat.</p></div>
+    <div class="price">50K / bln</div>
+  </div>
+</div>
+
+<div class="cta">
+  <h2>LET'S BUILD YOURS.</h2>
+  <p>Slot bulan ini tinggal 2. Amankan sekarang.</p>
+  <a href="https://wa.me/6281234567890?text=Halo%20Kemal,%20gue%20mau%20bikin%20web" target="_blank">Chat Kemal di WhatsApp →</a>
+</div>
+
+<div class="footer">
+  © 2026 Kemal Abidzar — Built with HTML & CSS. No template.<br>
+  Instagram: @malls_20
+</div>
+
+</div>
+</body>
+</html>
