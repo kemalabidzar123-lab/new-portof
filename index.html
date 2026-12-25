@@ -62,6 +62,78 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0
   .card.large{grid-column:span 1}
   .price-row{flex-direction:column;align-items:flex-start;gap:10px}
 }
+
+/* === CARD LATIN ECOMMERCE === */
+.latin-card {
+  background:#071426;
+  border:1px solid rgba(56,189,248,.25);
+  border-radius:28px;
+  padding:38px;
+  margin-top:28px;
+  transition:.45s cubic-bezier(.2,.8,.2,1);
+  position:relative;
+  overflow:hidden;
+}
+.latin-card::before {
+  content:"";
+  position:absolute; inset:0;
+  background:linear-gradient(120deg, transparent 30%, rgba(56,189,248,.14), transparent 70%);
+  transform:translateX(-120%);
+  transition:.8s;
+}
+.latin-card:hover {
+  transform:translateY(-8px);
+  border-color:rgba(56,189,248,.65);
+  box-shadow:0 24px 50px rgba(0,0,0,.55), 0 0 0 1px rgba(56,189,248,.15);
+}
+.latin-card:hover::before { transform:translateX(120%); }
+
+.latin-card .project-label {
+  color:#38bdf8; letter-spacing:4px; font-size:13px; margin-bottom:18px;
+}
+.latin-card h3 { color:white; font-size:32px; margin-bottom:16px; }
+.latin-card p { color:#cbd5e1; line-height:1.7; font-size:17px; }
+.latin-card .tech { color:#7dd3fc; margin:22px 0 28px; }
+.latin-card .tech span { color:#38bdf8; }
+
+.project-buttons { display:flex; gap:14px; flex-wrap:wrap; position:relative; z-index:2; }
+
+.btn-live, .btn-github {
+  display:inline-flex; align-items:center; gap:8px;
+  padding:14px 28px; border-radius:999px;
+  font-weight:700; text-decoration:none;
+  transition:.35s cubic-bezier(.2,.8,.2,1);
+}
+.btn-live {
+  background:#38bdf8; color:#04101f;
+  animation:denyutBiru 2s ease-in-out infinite;
+}
+.btn-live:hover {
+  transform:translateY(-4px) scale(1.04);
+  background:#7dd3fc;
+  box-shadow:0 14px 30px rgba(56,189,248,.45);
+}
+.btn-live .arrow { transition:.35s; }
+.btn-live:hover .arrow { transform:translate(3px,-3px) rotate(8deg); }
+
+.btn-github {
+  background:transparent; color:white;
+  border:1px solid rgba(255,255,255,.35);
+}
+.btn-github:hover {
+  transform:translateY(-4px);
+  border-color:#38bdf8; color:#7dd3fc;
+  background:rgba(56,189,248,.08);
+}
+
+@keyframes denyutBiru {
+  0%,100% { box-shadow:0 0 0 0 rgba(56,189,248,.45); }
+  50% { box-shadow:0 0 0 10px rgba(56,189,248,0); }
+}
+@media(max-width:700px){
+  .latin-card{padding:26px}
+  .latin-card h3{font-size:26px}
+}
 </style>
 </head>
 <body>
@@ -90,6 +162,26 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0
   <div style="display:flex;gap:12px;flex-wrap:wrap">
     <a href="https://stark-industries-pi.vercel.app/" target="_blank" style="background:#38bdf8;color:#04121f;padding:11px 22px;border-radius:999px;text-decoration:none;font-weight:bold;font-size:15px">View Live ↗</a>
     <a href="https://github.com/kemalabidzar123-lab/stark-industries" target="_blank" style="color:#fff;text-decoration:none;border:1px solid #334155;padding:10px 22px;border-radius:999px;font-size:15px">GitHub</a>
+  </div>
+</div>
+
+<div class="project-card latin-card">
+  <p class="project-label">04 — E-COMMERCE / PWA</p>
+  <h3>⛵ Latin Coffee and Brunch</h3>
+  <p>
+    Website e-commerce cafe dengan layout GrabFood, hero slider menu auto,
+    promo bundling auto slide, stiker best seller, cart & checkout WhatsApp,
+    login member, dan bisa di-install jadi aplikasi PWA di HP.
+  </p>
+  <p class="tech">HTML <span>•</span> CSS <span>•</span> JavaScript <span>•</span> PWA <span>•</span></p>
+
+  <div class="project-buttons">
+    <a href="https://kemalabidzar123-lab.github.io/ecommerce/" target="_blank" class="btn-live">
+      View Live <span class="arrow">↗</span>
+    </a>
+    <a href="https://github.com/kemalabidzar123-lab/ecommerce" target="_blank" class="btn-github">
+      GitHub
+    </a>
   </div>
 </div>
 
